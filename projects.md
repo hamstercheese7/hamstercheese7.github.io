@@ -37,8 +37,13 @@ Take a look at how many projects I was unable to stop myself from joining and/or
 
 * One Piece Zine Mods Community Discord Server (Invite Only)
 * One Piece Zine & Events Community Discord Server
-* [✏️ Hundred Line Last Defense Academy Zine](https://twitter.com/hundredlinezine) Also Formatting, Finance
-* [📦 OP The Nyan Piece Zine](https://twitter.com/thenyanpiece)
+* [✏️ OP Tashigi Zine](https://tashigizine.github.io/)
+* [✏️ OP Film Posters Zine](https://opfilmposterszine.carrd.co/)
+* [✏️ OP Pixel Art Zine](https://oppixelartzine.carrd.co/)
+* [✏️ OP Rocks Pirates Zine](https://rockspirateszine.carrd.co/), Also Formatting
+* [💸 OP Robin Zine](https://oprobinzine.carrd.co/)
+* [📦 Hundred Line Last Defense Academy Zine](https://twitter.com/hundredlinezine) Also Formatting, Finance
+* [✅ OP The Nyan Piece Zine](https://twitter.com/thenyanpiece)
 * [✅ OP Dark Carnival Zine](https://twitter.com/OPCircusZine)
 * [✅ OP Land Ho! Zine](https://twitter.com/opatlaszine)
 * [✅ OP Sticker Trove](https://twitter.com/opstickertrove)
@@ -61,10 +66,18 @@ Take a look at how many projects I was unable to stop myself from joining and/or
 
 ### Writer/Other Mod Positions
 
-* [✏️ Virtualization, a Code Lyoko Zine](https://codelyokozine2.carrd.co/) Formatting Mod
+* [✅ OP Seasons Vol. 2 Zine](https://opseasons.carrd.co/), Emergency Finance Mod
+* [✅ PBS Zine](https://bsky.app/profile/savepbszine.bsky.social), Formatting Mod
+* [✅ BkDk Futures Zine](https://bkdkfuture.carrd.co/), Emergency Co-Finance & Shipping Mod
+* [📦 Can Qiong Archives, an SVSSS Zine](https://cangqiongarchives.carrd.co/), Emergency Finance Mod
+* [✏️ Dessendre Family E33 Zine](https://dessendrezine.carrd.co/), Finance Mod
+* [✏️ Night in the Woods Zine](https://nitwzine.carrd.co/), Writing & Finance Mod
+* [✏️ Houseki no Kuni Refractions Zine](https://refractionszine.carrd.co/), Writing & Production Mod
+* [✏️ Project Hail Mary Cookbook Zine](https://phmcookbook.carrd.co/), Writing Mod
+* [📦 Virtualization, a Code Lyoko Zine](https://codelyokozine2.carrd.co/) Formatting Mod
 * [✅ Lockdown, BKDKBK Zine](lockdownzine.carrd.co) 
 * [✅ After Death, Life Again Zine](https://twitter.com/delysiumzine) 
-* [📦 Commrades: Kaiju No. 8 Zine](https://twitter.com/KaijuNo8Zine) 
+* [✅ Comrades: Kaiju No. 8 Zine](https://twitter.com/KaijuNo8Zine) 
 * [✅ 20,000 Leagues Under the Sea Zine](https://20kleagueszine.carrd.co/)
 * [✅ OP Cipher Pol Zine](https://twitter.com/CipherPolZine) Formatting Mod
 * [✅ OP Ghost Princess: A Merch Project](https://twitter.com/PeronaProject)
@@ -87,6 +100,7 @@ Take a look at how many projects I was unable to stop myself from joining and/or
 
 ### Writer for
 
+* [✅ Lupin the 3rd Zine](https://fiveofakindlupinzine.neocities.org/)
 * [✅ Polar Lights Zine](https://polarlightszine.itch.io/)
 * [✅ OP Buggy Zine](https://buggy-zine.carrd.co/)
 * [✅ OP Moments in the Sun Zine](https://twitter.com/alabastazine)
